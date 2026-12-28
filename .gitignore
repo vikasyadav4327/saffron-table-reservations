@@ -1,0 +1,29 @@
+# Local demo database and runtime sidecars
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.sqlite3-wal
+*.sqlite3-shm
+*.db
+*.db-wal
+*.db-shm
+
+# Python/session artifacts
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.venv/
+venv/
+.env
+.env.*
+*.log
+tmp/
+temp/
+node_modules/
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.sqlite-journal
+*.sqlite3-journal
+*.db-journal
