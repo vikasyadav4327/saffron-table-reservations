@@ -2,6 +2,8 @@
 
 This add-on preserves the original local `app.py` and its Python/SQLite transactional reservation Store. It layers a separate hosted entrypoint and an adapted copy of the original responsive interface over that Store. **This is an independent AI-assisted portfolio demonstration for an invented restaurant.** No actual reservations, customer information, messages or payments are collected.
 
+**[Verified public demo](https://saffron-table-reservations.onrender.com/)** — Render Free may sleep, wake slowly or reset temporary synthetic session data.
+
 ## Run the hosted adapter locally
 
 Python 3.10+ standard library, no third-party dependencies.
@@ -36,6 +38,6 @@ Render docs: https://render.com/docs/free and https://render.com/docs/your-first
 python -B -m unittest discover -s hosted/tests -p test_hosted.py -v
 ```
 
-Four hosted integration suites cover per-session isolation, idempotency/capacity/cancel/reset, Host/Origin/CSRF and cookie options, malformed bodies and strict synthetic inputs, expiry/rate limiting. Real headless Chrome tested at 320, 390 and 1440 pixels with original design assets: menu filters, booking, diary, cancellation restoring available seats, reset, zero external requests or JavaScript errors. Public free service not yet deployed or verified; local tests do not imply hosted production readiness.
+Four hosted integration suites cover per-session isolation, idempotency/capacity/cancel/reset, Host/Origin/CSRF and cookie options, malformed bodies and strict synthetic inputs, expiry/rate limiting. Real headless Chrome tested at 320, 390 and 1440 pixels with original design assets: menu filters, booking, diary, cancellation restoring available seats, reset, zero external requests or JavaScript errors. The public free service additionally passed independent HTTPS health, homepage, two-session isolation, booking/idempotency, cross-origin and cross-session rejection, cancellation and reset checks. These tests do not imply production readiness.
 
 For reproducible optional Chrome QA, set `PYTHON_EXE` and `CHROME_EXE` to your installed executables and run `node hosted/tests/browser_qa.cjs` (Node 22+ with WebSocket). Screenshots are written to a new temporary directory.

@@ -1,6 +1,8 @@
 # Saffron Table V3 — restaurant site and seating diary
 
-**Independent fictional portfolio project.** This is a privately runnable restaurant prototype, not a real client, venue or live dining booking service. It demonstrates a customer-facing restaurant website and a small end-to-end restaurant workflow, with no contact data, payments or external messages.
+**Independent fictional portfolio project.** This is an independent AI-assisted restaurant prototype with a local and hosted demonstration, not a real client, venue or live dining booking service. It demonstrates a customer-facing restaurant website and a small end-to-end restaurant workflow, with no contact data, payments or external messages.
+
+**[Open the verified live demo on Render](https://saffron-table-reservations.onrender.com/)** — real Python/SQLite backend, fictional session-only reservations. The free service may take about a minute to wake after inactivity. Your isolated demo diary expires or resets when the free host restarts; no real bookings, customer data or payments are collected.
 
 ![Restaurant home](screenshots/01-desktop.png)
 
@@ -86,8 +88,8 @@ Existing Chromium can be selected with the CHROMIUM_PATH environment variable. T
 
 ## File guide
 
-`app.py` local transactional server and DB logic; `static/` design, JavaScript, local artwork; `tests/` unit/API/browser QA source; `screenshots/` actual evidence; `ASSETS.md` asset provenance; `PORTFOLIO.md` honest case study. Original development snapshots remain outside this clean repository. No real customer, generated demand/revenue claims, external publishing, payment or paid dependencies. For production: HTTPS, authenticated staff roles, request/CSRF hardening, server deployment, monitoring/backups, time zone, table/duration semantics, actual venue rules and privacy/accessibility review are separately scoped.
+`app.py` local transactional server and DB logic; `static/` design, JavaScript, local artwork; `tests/` unit/API/browser QA source; `screenshots/` actual evidence; `ASSETS.md` asset provenance; `PORTFOLIO.md` honest case study. Original development snapshots remain outside this clean repository. No real customer, generated demand/revenue claims, payment or paid dependencies. For production: HTTPS, authenticated staff roles, request/CSRF hardening, server deployment, monitoring/backups, time zone, table/duration semantics, actual venue rules and privacy/accessibility review are separately scoped.
 
-## Hosted portfolio demo (prepared, not yet live)
+## Hosted portfolio demo
 
-A separate [Render Free hosted adapter](hosted/README.md) reuses the actual Python/SQLite transactional Store with isolated synthetic browser-session diaries, strict request checks, temporary data and no real bookings or customer information. The original loopback-only project is unchanged. The hosted adapter passed local API and real Chrome tests; deployment and public URL verification remain pending.
+A separate [Render Free hosted adapter](hosted/README.md) reuses the actual Python/SQLite transactional Store with isolated synthetic browser-session diaries, strict request checks, temporary data and no real bookings or customer information. The original loopback-only project is unchanged. The hosted adapter passed local API and real Chrome tests. Independent HTTPS smoke testing of the live service passed health, home page, synthetic booking, idempotency, isolated staff diary, cross-session cancellation rejection, origin/CSRF rejection, cancellation restoring capacity, and reset. Browser-session cookies are Secure, HttpOnly and SameSite=Strict. The live link above is verified; no paid database or production service is claimed.
