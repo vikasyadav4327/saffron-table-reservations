@@ -1,0 +1,9 @@
+services:
+  - type: web
+    name: saffron-table-portfolio-demo
+    runtime: python
+    plan: free
+    buildCommand: python --version
+    startCommand: python -B hosted/hosted_app.py
+    healthCheckPath: /health
+    autoDeployTrigger: "off"
